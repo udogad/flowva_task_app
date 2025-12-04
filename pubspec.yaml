@@ -1,0 +1,59 @@
+name: flowva_tasks_app
+description: >
+  Production-ready task management app with Supabase, Riverpod, Hive, and Clean Architecture.
+  Demonstrates realtime sync, offline support, and secure authentication.
+
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  cached_network_image: ^3.3.0
+  cupertino_icons: ^1.0.6
+  dio: ^5.3.1
+  flutter_riverpod: ^3.0.3
+  flutter_secure_storage: ^10.0.0-beta.5
+  freezed_annotation: ^3.1.0
+  go_router: ^14.0.0
+  hive: ^2.2.3
+  hive_flutter: ^1.1.0
+  image_picker: ^1.0.4
+  intl: ^0.20.2
+  json_annotation: ^4.8.1
+  logger: ^2.0.1
+  riverpod_annotation: ^3.0.3
+  supabase: ^2.10.0
+  supabase_flutter: ^2.10.3
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  build_runner: ^2.4.6
+  flutter_lints: ^6.0.0
+  freezed: ^3.2.3
+  hive_test: ^1.0.0
+  json_serializable: ^6.7.1
+  mockito: ^5.4.4
+  mocktail: ^1.0.0
+  riverpod_generator: ^3.0.3
+
+flutter:
+  uses-material-design: true
+
+  assets:
+    - assets/
+    - assets/demo/
+    - assets/icons/
+    - assets/images/
+
+  fonts:
+    - family: RobotoFlex
+      fonts:
+        - asset: assets/fonts/RobotoFlex-Regular.ttf
+        - asset: assets/fonts/RobotoFlex-Bold.ttf
+          weight: 700
